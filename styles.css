@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: rgb(9, 112, 172);
+  /* color: white; */
+  padding: 20px;
+  margin: 10px 10px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+#formularioUsuarioContraseña {
+  color: white;
+}
+
+input,
+button {
+  display: block;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 5px;
+  border: 2px solid rgba(0, 0, 0, 0.575);
+  border-radius: 10px;
+  width: 300px;
+}
+
+button {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: aquamarine;
+  opacity: 0.8;
+}
+
+.mensaje-error1 .mensaje-error2 {
+  color: red;
+  font-weight: bold;
+}
+
+.mensaje-valido1 .mensaje-valido2 {
+  color: green;
+  font-weight: bold;
+}
