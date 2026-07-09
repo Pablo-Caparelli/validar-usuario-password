@@ -74,7 +74,7 @@ formulario.addEventListener("submit", function (e) {
   const resultado2 = validarContraseña(contraseña);
 
   if (resultado1 === "El usuario es válido") {
-    mensaje1.textContent === resultado1;
+    mensaje1.textContent = resultado1;
     mensaje1.className = "mensaje-valido1";
   } else {
     mensaje1.textContent = resultado1;
